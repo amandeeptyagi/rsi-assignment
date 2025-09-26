@@ -89,14 +89,20 @@ Expected output:
 
 
 ## phase 2
+``` bash
 cd producer
 npm start
+```
 
 
 ## phase 3
+``` bash
 cd rsi_service
 cargo run
+```
 
 ## rsi proxy
+``` bash
 cd rsi-proxy
 node index.js
+```
