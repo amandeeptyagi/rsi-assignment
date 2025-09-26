@@ -85,3 +85,18 @@ Expected output:
 -   Redpanda + Console running successfully
 -   Topics created: `trade-data`, `rsi-data`
 -   Verification via CLI (`rpk`) and Console UI
+
+
+
+## phase 2
+cd producer
+npm start
+
+
+## phase 3
+cd rsi_service
+cargo run
+
+## rsi proxy
+cd rsi-proxy
+node index.js
